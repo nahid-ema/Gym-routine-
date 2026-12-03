@@ -1,0 +1,6 @@
+{
+  "name": "IronTrack Workout Tracker",
+  "description": "Mobile-first workout tracker and rest timer with preloaded Push-Pull-Legs weekly routine and local persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

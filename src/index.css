@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+@theme {
+  --color-zinc-750: #2e2e36;
+  --color-zinc-850: #1e1e24;
+  --color-zinc-950: #09090b;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .tap-highlight-transparent {
+    -webkit-tap-highlight-color: transparent;
+  }
+}

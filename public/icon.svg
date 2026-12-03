@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#09090b"/>
+  <rect x="20" y="20" width="472" height="472" rx="96" fill="none" stroke="#27272a" stroke-width="10"/>
+  <!-- Stylized Dumbbell Emblem -->
+  <g fill="#22d3ee">
+    <!-- Center Bar -->
+    <rect x="176" y="236" width="160" height="40" rx="10"/>
+    <!-- Left Inner Plate -->
+    <rect x="132" y="160" width="44" height="192" rx="14"/>
+    <!-- Left Outer Plate -->
+    <rect x="82" y="192" width="38" height="128" rx="12" fill="#06b6d4"/>
+    <!-- Right Inner Plate -->
+    <rect x="336" y="160" width="44" height="192" rx="14"/>
+    <!-- Right Outer Plate -->
+    <rect x="392" y="192" width="38" height="128" rx="12" fill="#06b6d4"/>
+  </g>
+</svg>
